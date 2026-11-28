@@ -80,7 +80,7 @@ LinkLogs by ELabs has no accounts, so there is no account to delete. What you ca
 
 1. **Links, notes, reminders and settings.** These are only on your phone. Delete a link in the app, or uninstall LinkLogs (or clear its storage in Android settings) to delete everything at once. Nothing is kept anywhere else.
 2. **Purchase records held by RevenueCat.** Email elabs.linklogs@gmail.com with the subject "Delete my data" and your Google Play order number (it starts with GPA. and is in your Google Play receipt email). We delete the RevenueCat record within 30 days and confirm by email. Google Play keeps its own copy of the order, as it does for any Play purchase; manage it in your Google account.
-3. **Advertising data held by Google.** Reset or delete your advertising ID in Android settings (Settings > Privacy > Ads). Google's own controls are at https://myadcenter.google.com.
+3. **Advertising data held by Google.** Reset or delete your advertising ID in your phone's privacy settings, under Ads. Google's own controls are at https://myadcenter.google.com.
 
 ## Children
 
